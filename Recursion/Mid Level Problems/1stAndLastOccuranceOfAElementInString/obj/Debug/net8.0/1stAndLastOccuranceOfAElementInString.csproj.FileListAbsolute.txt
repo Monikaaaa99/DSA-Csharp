@@ -1,0 +1,14 @@
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\bin\Debug\net8.0\1stAndLastOccuranceOfAElementInString.exe
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\bin\Debug\net8.0\1stAndLastOccuranceOfAElementInString.deps.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\bin\Debug\net8.0\1stAndLastOccuranceOfAElementInString.runtimeconfig.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\bin\Debug\net8.0\1stAndLastOccuranceOfAElementInString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\bin\Debug\net8.0\1stAndLastOccuranceOfAElementInString.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.AssemblyInfoInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.AssemblyInfo.cs
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.csproj.CoreCompileInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\refint\1stAndLastOccuranceOfAElementInString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\1stAndLastOccuranceOfAElementInString.genruntimeconfig.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\1stAndLastOccuranceOfAElementInString\obj\Debug\net8.0\ref\1stAndLastOccuranceOfAElementInString.dll

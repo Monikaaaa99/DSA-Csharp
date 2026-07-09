@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Tarjan'sAlgo-Bridge/1.0.0": {
+        "runtime": {
+          "Tarjan'sAlgo-Bridge.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tarjan'sAlgo-Bridge/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DepthFirstSearch(DFS)/1.0.0": {
+        "runtime": {
+          "DepthFirstSearch(DFS).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DepthFirstSearch(DFS)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

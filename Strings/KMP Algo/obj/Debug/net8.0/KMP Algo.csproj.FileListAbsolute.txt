@@ -1,0 +1,14 @@
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\bin\Debug\net8.0\KMP Algo.exe
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\bin\Debug\net8.0\KMP Algo.deps.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\bin\Debug\net8.0\KMP Algo.runtimeconfig.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\bin\Debug\net8.0\KMP Algo.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\bin\Debug\net8.0\KMP Algo.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.AssemblyInfoInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.AssemblyInfo.cs
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.csproj.CoreCompileInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\refint\KMP Algo.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\KMP Algo.genruntimeconfig.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Strings\KMP Algo\obj\Debug\net8.0\ref\KMP Algo.dll

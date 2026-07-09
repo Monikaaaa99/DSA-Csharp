@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AllUniqueSubsequence/1.0.0": {
+        "runtime": {
+          "AllUniqueSubsequence.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AllUniqueSubsequence/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

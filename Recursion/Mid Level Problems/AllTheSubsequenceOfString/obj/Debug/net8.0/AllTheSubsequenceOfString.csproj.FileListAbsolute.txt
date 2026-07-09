@@ -1,0 +1,14 @@
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\bin\Debug\net8.0\AllTheSubsequenceOfString.exe
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\bin\Debug\net8.0\AllTheSubsequenceOfString.deps.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\bin\Debug\net8.0\AllTheSubsequenceOfString.runtimeconfig.json
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\bin\Debug\net8.0\AllTheSubsequenceOfString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\bin\Debug\net8.0\AllTheSubsequenceOfString.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.AssemblyInfoInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.AssemblyInfo.cs
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.csproj.CoreCompileInputs.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\refint\AllTheSubsequenceOfString.dll
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.pdb
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\AllTheSubsequenceOfString.genruntimeconfig.cache
+C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Recursion\Mid Level Problems\AllTheSubsequenceOfString\obj\Debug\net8.0\ref\AllTheSubsequenceOfString.dll

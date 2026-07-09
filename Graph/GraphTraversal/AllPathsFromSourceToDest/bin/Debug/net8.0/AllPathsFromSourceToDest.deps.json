@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AllPathsFromSourceToDest/1.0.0": {
+        "runtime": {
+          "AllPathsFromSourceToDest.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AllPathsFromSourceToDest/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

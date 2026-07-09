@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CheckIfArrayIsSorted", "CheckIfArrayIsSorted.csproj", "{C578C3D1-6E6E-42C5-809D-5F8949D42AEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C578C3D1-6E6E-42C5-809D-5F8949D42AEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C578C3D1-6E6E-42C5-809D-5F8949D42AEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C578C3D1-6E6E-42C5-809D-5F8949D42AEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C578C3D1-6E6E-42C5-809D-5F8949D42AEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DBF125D-B429-48EA-80AB-A5556BD54B55}
+	EndGlobalSection
+EndGlobal

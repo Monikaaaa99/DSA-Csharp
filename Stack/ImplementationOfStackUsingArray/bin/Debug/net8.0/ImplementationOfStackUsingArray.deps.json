@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ImplementationOfStackUsingArray/1.0.0": {
+        "runtime": {
+          "ImplementationOfStackUsingArray.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ImplementationOfStackUsingArray/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
