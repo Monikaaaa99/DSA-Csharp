@@ -10,14 +10,14 @@
         "projectUniqueName": "C:\\Monika\\DSA\\Recursion\\Advanced Level Problems\\NumberOfWaysToInviteToAParty\\NumberOfWaysToInviteToAParty.csproj",
         "projectName": "NumberOfWaysToInviteToAParty",
         "projectPath": "C:\\Monika\\DSA\\Recursion\\Advanced Level Problems\\NumberOfWaysToInviteToAParty\\NumberOfWaysToInviteToAParty.csproj",
-        "packagesPath": "C:\\Users\\Z004RFJK\\.nuget\\packages\\",
+        "packagesPath": "C:\Monika\.nuget\\packages\\",
         "outputPath": "C:\\Monika\\DSA\\Recursion\\Advanced Level Problems\\NumberOfWaysToInviteToAParty\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Z004RFJK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\Monika\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

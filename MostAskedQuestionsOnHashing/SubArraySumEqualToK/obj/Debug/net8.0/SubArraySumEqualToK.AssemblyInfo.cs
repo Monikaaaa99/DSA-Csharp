@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SubArraySumEqualToK")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b61fba6c009b7de475abe3db7c9414cc56371c1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37effa670e55de82c12bb084ec6c507cb8f75e24")]
 [assembly: System.Reflection.AssemblyProductAttribute("SubArraySumEqualToK")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SubArraySumEqualToK")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
