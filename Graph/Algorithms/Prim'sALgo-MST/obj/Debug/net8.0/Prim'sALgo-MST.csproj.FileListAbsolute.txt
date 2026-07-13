@@ -1,28 +1,28 @@
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\refint\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\ref\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\refint\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\ref\Prim'sALgo-MST.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.exe
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.deps.json
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.runtimeconfig.json
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfoInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfo.cs
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.csproj.CoreCompileInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\refint\Prim'sALgo-MST.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.genruntimeconfig.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\ref\Prim'sALgo-MST.dll
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfoInputs.cache
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.AssemblyInfo.cs
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.csproj.CoreCompileInputs.cache
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.dll
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\refint\Prim'sALgo-MST.dll
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.pdb
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.exe
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.deps.json
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.runtimeconfig.json
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.dll
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\bin\Debug\net8.0\Prim'sALgo-MST.pdb
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\Prim'sALgo-MST.genruntimeconfig.cache
+C:\Monika\DSA\Graph\Algorithms\Prim'sALgo-MST\obj\Debug\net8.0\ref\Prim'sALgo-MST.dll

@@ -1,14 +1,14 @@
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\refint\QuickSort.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\ref\QuickSort.dll
+C:\Monika\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.exe
+C:\Monika\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.deps.json
+C:\Monika\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.runtimeconfig.json
+C:\Monika\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.dll
+C:\Monika\DSAPractice\Sorting\QuickSort\bin\Debug\net8.0\QuickSort.pdb
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfoInputs.cache
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfo.cs
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.csproj.CoreCompileInputs.cache
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.dll
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\refint\QuickSort.dll
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.pdb
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\QuickSort.genruntimeconfig.cache
+C:\Monika\DSAPractice\Sorting\QuickSort\obj\Debug\net8.0\ref\QuickSort.dll

@@ -1,28 +1,28 @@
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\refint\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\ref\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\refint\Dijkstra'sAlgo.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\ref\Dijkstra'sAlgo.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.exe
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.deps.json
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.runtimeconfig.json
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfoInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfo.cs
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.csproj.CoreCompileInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\refint\Dijkstra'sAlgo.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.genruntimeconfig.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\ref\Dijkstra'sAlgo.dll
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.exe
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.deps.json
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.runtimeconfig.json
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.dll
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\bin\Debug\net8.0\Dijkstra'sAlgo.pdb
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfoInputs.cache
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.AssemblyInfo.cs
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.csproj.CoreCompileInputs.cache
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.dll
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\refint\Dijkstra'sAlgo.dll
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.pdb
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\Dijkstra'sAlgo.genruntimeconfig.cache
+C:\Monika\DSA\Graph\Algorithms\Dijkstra'sAlgo\obj\Debug\net8.0\ref\Dijkstra'sAlgo.dll

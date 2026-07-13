@@ -1,14 +1,14 @@
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\refint\Kosaraju'sALgo-SCC.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\ref\Kosaraju'sALgo-SCC.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.exe
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.deps.json
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.runtimeconfig.json
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\bin\Debug\net8.0\Kosaraju'sALgo-SCC.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.AssemblyInfoInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.AssemblyInfo.cs
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.csproj.CoreCompileInputs.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\refint\Kosaraju'sALgo-SCC.dll
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.pdb
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\Kosaraju'sALgo-SCC.genruntimeconfig.cache
+C:\Monika\DSAPractice\Graph\Algorithms\Kosaraju'sALgo-SCC\obj\Debug\net8.0\ref\Kosaraju'sALgo-SCC.dll

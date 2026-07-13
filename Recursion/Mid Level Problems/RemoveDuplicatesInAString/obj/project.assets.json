@@ -8,19 +8,24 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Z004RFJK\\.nuget\\packages\\": {}
+    "C:\\Users\\Z004RFJK\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Z004RFJK\\OneDrive - Siemens Healthineers\\Desktop\\DSAPractice\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\RemoveDuplicatesInAString.csproj",
+      "projectUniqueName": "C:\\Monika\\DSA\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\RemoveDuplicatesInAString.csproj",
       "projectName": "RemoveDuplicatesInAString",
-      "projectPath": "C:\\Users\\Z004RFJK\\OneDrive - Siemens Healthineers\\Desktop\\DSAPractice\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\RemoveDuplicatesInAString.csproj",
+      "projectPath": "C:\\Monika\\DSA\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\RemoveDuplicatesInAString.csproj",
       "packagesPath": "C:\\Users\\Z004RFJK\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Z004RFJK\\OneDrive - Siemens Healthineers\\Desktop\\DSAPractice\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\obj\\",
+      "outputPath": "C:\\Monika\\DSA\\Recursion\\Mid Level Problems\\RemoveDuplicatesInAString\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
         "C:\\Users\\Z004RFJK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -45,7 +50,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -61,12 +67,30 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.26, 8.0.26]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.26, 8.0.26]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.26, 8.0.26]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.26, 8.0.26]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

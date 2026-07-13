@@ -1,14 +1,14 @@
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.AssemblyInfoInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.AssemblyInfo.cs
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.csproj.CoreCompileInputs.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.exe
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.deps.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.runtimeconfig.json
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\refint\N-Queens.dll
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.pdb
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.genruntimeconfig.cache
-C:\Users\Z004RFJK\OneDrive - Siemens Healthineers\Desktop\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\ref\N-Queens.dll
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.AssemblyInfoInputs.cache
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.AssemblyInfo.cs
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.csproj.CoreCompileInputs.cache
+C:\Monika\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.exe
+C:\Monika\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.deps.json
+C:\Monika\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.runtimeconfig.json
+C:\Monika\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.dll
+C:\Monika\DSAPractice\BackTracking\N-Queens\bin\Debug\net8.0\N-Queens.pdb
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.dll
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\refint\N-Queens.dll
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.pdb
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\N-Queens.genruntimeconfig.cache
+C:\Monika\DSAPractice\BackTracking\N-Queens\obj\Debug\net8.0\ref\N-Queens.dll
